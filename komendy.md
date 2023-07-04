@@ -1,5 +1,5 @@
 legenda:
-pomiędzy [] jest odmiana komendy
+pomiędzy [ ] jest odmiana komendy
 po znaku = wyjaśnienie
 
 
