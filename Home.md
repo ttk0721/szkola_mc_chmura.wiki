@@ -1,4 +1,4 @@
-# strony naszej wiki:
+# podstawowe:
 
 [Logowanie i rejestracja ](https://github.com/ttk0721/szkola_mc_chmura_wiki_i_problemy/wiki/Logowanie-i-rejestracjia)
 
